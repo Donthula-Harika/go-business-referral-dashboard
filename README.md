@@ -34,10 +34,12 @@ npm run dev
 
 ## Deployment
 
-Live URL:
 
-(Add Vercel URL here)
+
+## Live Demo
+
+https://go-business-referral-dashboard.vercel.app
 
 ## GitHub Repository
 
-(Add GitHub Repository URL here)
+https://github.com/Donthula-Harika/go-business-referral-dashboard
