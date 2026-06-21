@@ -1,0 +1,24 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #fff8f2;
+  padding: 30px 60px;
+}
+
+.dashboard-header {
+  margin-bottom: 40px;
+}
+
+.dashboard-title {
+  color: #4a3f35;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+  color: #7d6e63;
+  font-size: 1.1rem;
+}
+
+.dashboard-section {
+  margin-bottom: 35px;
+}

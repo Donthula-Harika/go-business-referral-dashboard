@@ -1,0 +1,79 @@
+.notfound-container {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #fff8f2,
+    #fceae8
+  );
+
+  padding: 20px;
+}
+
+.notfound-card {
+  background: white;
+
+  padding: 60px;
+
+  border-radius: 30px;
+
+  text-align: center;
+
+  box-shadow:
+    0 12px 30px rgba(
+      0,
+      0,
+      0,
+      0.08
+    );
+
+  max-width: 500px;
+
+  width: 100%;
+}
+
+.error-code {
+  font-size: 6rem;
+
+  color: #e07a5f;
+
+  margin-bottom: 10px;
+}
+
+.error-title {
+  color: #4a3f35;
+
+  margin-bottom: 15px;
+}
+
+.error-text {
+  color: #7d6e63;
+
+  margin-bottom: 30px;
+}
+
+.back-home-btn {
+  display: inline-block;
+
+  background: #e07a5f;
+
+  color: white;
+
+  padding: 14px 24px;
+
+  border-radius: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.back-home-btn:hover {
+  background: #d66b4d;
+
+  transform: translateY(-3px);
+}

@@ -1,0 +1,80 @@
+.details-page {
+  min-height: 100vh;
+
+  background: #fff8f2;
+
+  padding: 30px 60px;
+}
+
+.details-card {
+  background: white;
+
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 8px 20px rgba(
+    0,
+    0,
+    0,
+    0.08
+  );
+}
+
+.details-title {
+  color: #4a3f35;
+
+  margin-bottom: 25px;
+}
+
+.partner-name {
+  color: #e07a5f;
+
+  margin-bottom: 30px;
+}
+
+.detail-item {
+  background: #fff4ef;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  margin-bottom: 20px;
+}
+
+.detail-item span {
+  color: #7d6e63;
+
+  font-size: 0.95rem;
+}
+
+.detail-item p {
+  margin-top: 10px;
+
+  font-size: 1.2rem;
+
+  font-weight: 600;
+
+  color: #4a3f35;
+}
+
+.back-link {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #e07a5f;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.back-link:hover {
+  color: #d66b4d;
+}

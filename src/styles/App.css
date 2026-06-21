@@ -1,0 +1,36 @@
+/* Warm color palette */
+:root{
+  --bg-color:#FFF8F2;
+  --card-bg:#FFFFFF;
+  --primary:#E07A5F;
+  --primary-hover:#D66B4D;
+  --secondary:#F4A261;
+  --soft-pink:#FCEAE8;
+  --border:#F2D6C9;
+  --text:#4A3F35;
+  --shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  background:var(--bg-color);
+  color:var(--text);
+  font-family:'Segoe UI', sans-serif;
+  line-height:1.6;
+}
+
+button{
+  cursor:pointer;
+  border:none;
+  transition:0.3s;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}

@@ -1,0 +1,60 @@
+.section-title {
+  color: #4a3f35;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(220px, 1fr)
+  );
+  gap: 20px;
+}
+
+.overview-card {
+  background: linear-gradient(
+    135deg,
+    #fceae8,
+    #fff7ed
+  );
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 20px rgba(
+      0,
+      0,
+      0,
+      0.08
+    );
+
+  transition: all 0.3s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 12px 30px rgba(
+      0,
+      0,
+      0,
+      0.12
+    );
+}
+
+.overview-card h3 {
+  color: #7d6e63;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.overview-card p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #e07a5f;
+}
